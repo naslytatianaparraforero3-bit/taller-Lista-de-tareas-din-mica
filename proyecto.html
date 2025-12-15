@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+
+  
+  <div id="loader">
+    <div class="loading-bar"></div>
+  </div>
+
+
+  <p id="errorMessage" class="error hidden">
+    Por favor agrega los datos faltantes
+  </p>
+
+  <div class="form-container">
+    <input type="text" id="taskName" placeholder="Nombre de la tarea">
+    <select id="taskState">
+      <option value="">-- Selecciona estado --</option>
+      <option value="pendiente">PENDIENTE</option>
+      <option value="en-proceso">EN PROCESO</option>
+      <option value="finalizado">FINALIZADO</option>
+    </select>
+  </div>
+
+  <button id="addButton">Agregar</button>
+
+  <div class="columns">
+    <div class="column">
+      <h2>Pendiente</h2>
+      <div id="pendiente"></div>
+    </div>
+
+    <div class="column">
+      <h2>En proceso</h2>
+      <div id="en-proceso"></div>
+    </div>
+
+    <div class="column">
+      <h2>Finalizado</h2>
+      <div id="finalizado"></div>
+    </div>
+  </div>
+
+  <script src="proyecto.js"></script>
+</body>
+</html>
